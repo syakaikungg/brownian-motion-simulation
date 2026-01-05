@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brownian Motion Simulation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Brownian Motion Simulation</h1>
+        <div class="controls">
+            <button id="restartBtn">Restart</button>
+            <div class="control-group">
+                <label for="speedRange">Simulation Speed</label>
+                <input type="range" id="speedRange" min="0.1" max="3" step="0.1" value="1">
+            </div>
+            <div class="stats">
+                <p>Collisions: <span id="collisionCount">0</span></p>
+            </div>
+        </div>
+        <canvas id="simCanvas"></canvas>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
